@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T18:10:10+00:00",
-  "asof": "2026-11-30",
+  "generated": "2026-12-02T01:00:10+00:00",
+  "asof": "2026-12-02",
   "source": "Google News RSS (negation-aware headline sentiment)",
   "symbols": {
     "WTIUSD": {
@@ -8,21 +8,42 @@
       "signal": "BUY",
       "strength": "HIGH",
       "net_bias": "bullish",
-      "net_score": 33,
+      "net_score": 41,
       "counts": {
         "bullish": 12,
-        "bearish": 1,
-        "neutral": 26
+        "bearish": 0,
+        "neutral": 28
       },
-      "n_total": 39,
-      "why": "BUY bias - news flow is bullish: 12 bullish vs 1 bearish headlines (net +33). Main drivers: 'Crude Prices Push Higher on Concerns Over Global Supply Disr' (+); 'Oil Inventories Headed Toward Multi-Decade Lows, US EIA Warn' (+).",
+      "n_total": 40,
+      "why": "BUY bias - news flow is bullish: 12 bullish vs 0 bearish headlines (net +41). Main drivers: 'US EIA Concedes Middle East Supply Disruptions are Far Worse' (+); 'Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran ' (+).",
       "headlines": [
         {
-          "title": "Crude Prices Push Higher on Concerns Over Global Supply Disruptions - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbVBxQ083NDhIeERCWlhzZGtHRnpxWkhySEFFSS1zNC05NEhXUzlIdjVwZ0RXczF3TlN0WjQ0M0FvUVFCX2VNRFVjYl9hMzF6dkhIdmJYcDcxdGsycWlsR2FPX0F2MjQwdzJHbXVKblpjVjY1UkhKYk9YZlg2enpVeXZERk1kOEtrSndOYTJYVW1zTjh2dDFLWnRHMTNlaFNYaURXRElyczhSSVg3Slh5enRBZDBhaG1kN1UtQjk1V0ZLeUk?oc=5",
-          "pubdate": "Wed, 25 Nov 2026 20:19:40 GMT",
+          "title": "US EIA Concedes Middle East Supply Disruptions are Far Worse Than Prior Estimates - EnergyNow",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYnBYTlphRWRDWFUxbmI3RUxzNm12UUVtcVBHRy12bXZ1Uk40R3VCWHZLeEJyeDJTeDhNeXN4T2RzZ3FtZW5FdEk4YWJMSm1xbm01VUQ3QktrdnhsQU5pam1mbGhnN0pzTUh6ZEJMcHBSSEtTSGNPMy1VMUJFN3MtM2R5MXFoUWNYWWczekl6Y0N2UWhzakxXZ1d2Vm5OaUw4NFcwanFKVFNFeExwd1M3Sg?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 00:20:44 GMT",
           "bias": "bullish",
           "score": 6
+        },
+        {
+          "title": "Why Is Oil Up Today? WTI Crude Jumps 4.9% to $86.47 as Iran Attacks on Hormuz Tankers Intensify - Around Prague",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOEpJLXllZ0RzZi1jU25EQUY2VjRCRVRIRnpQdHVXZUlGbXo1WEpPSWM2VlNYOW5nRkI1dE5fYWRLQms3S0g5ZWlvd25nVUZVN2NfYlNqbU9xVlNicHRWbFZ3UEV6MjVnUEQta21vbEd5dTQ2eVVUNW40OHRhVTZxVjMtMjRWQTRSYmFrSllPVUZnTTFyLWoycXJZeUM5TWd2QWprbTlXdzNpVWxMdkE?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 15:32:40 GMT",
+          "bias": "bullish",
+          "score": 5
+        },
+        {
+          "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz - U.S. Central Command (.mil)",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc2JSdVZhVXUwOXNzckV2THdLeEd5UjJvUHlxVTM1a3R4RWRGSFJIN0hQMmFkdHY0ZU5jY1NTVDM3SHNFeDQyZGVldUliNkRJUDhDb1pOblhPQlEteFFqZnRCSFFTZVV4bUNQZEVpMHFXaGJRM0Y3ZVY2SnoxankxbVVpMFZmejEtTWUwckFPbUdIZlJFeXZCZlE0OFNUWEZITGl6emhUM1M5ZlBaRHdqMG9xbW9uYlZpdXFGYnhMV3NWckpvSlFwUGd2SkpvT0FYSEc5b1M1WWRnZw?oc=5",
+          "pubdate": "Mon, 30 Nov 2026 02:28:37 GMT",
+          "bias": "bullish",
+          "score": 5
+        },
+        {
+          "title": "Oil prices surge amid fresh attacks, surplus warnings - Transport Topics",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0X0pBSklYNnVyckp0ckVadDB1WmRpSjVFMXJYSXdseVYxdnBxR2k0OEZBOEI3NzJqU1R4QjNBTS1qOVc3dndRQlhaa29DalBXbi11V0dLN1VnU3c2aUJpSVo0S3pfaG1WTWVr?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 12:59:04 GMT",
+          "bias": "bullish",
+          "score": 4
         },
         {
           "title": "Oil Inventories Headed Toward Multi-Decade Lows, US EIA Warns - EnergyNow",
@@ -32,30 +53,9 @@
           "score": 4
         },
         {
-          "title": "WTI OIl is looking for direction around $83.00 despite ongoing attacks in Hormuz - FXStreet",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTl5LTFNd3RJald1cXl5ZU5vXzhiaHV3T2RuTUtIY2M3VEc1MkdFaUlNYXlnVWViZTBiTEtjY1NqSV9yVUhEcThVZ1V5VkFoOHdaby0tZzhjSlZrNmMwRmlXSmtMVkZuaTc1azFMakVYX3o4SHVTYW5jOWx2RmhicTRXazh3TTgwTUhSM0ludENNRzZzd0l1S0tmUG1mYkM5OGpkUjNoaDl5OEFKN2JpVnFYUHV3SkRYLVBpTFp3?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 12:40:03 GMT",
-          "bias": "bullish",
-          "score": 3
-        },
-        {
-          "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz? - Al Jazeera",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3I4MGp5b2Mzb1VkTlZrMWFCRnRiUzdGNHNjZmxOSWNSWWo4RUNjODVlZnZXbzFmcUc1TGtfbnhOMm1pZnpNRXFfUUs2Q0phdy1heW9RZHVUU09sX0hxeWptU2NlZFktekRTc1J6ZkJKd0paMS1ySzF0ek5SVFFHbHVoTkhoaE5udlUtR2JxTWd5aVJyYjF0YjNKbDRkTFZlRjl0UnhNMUdXWGZDTDJNemdWUdIBuAFBVV95cUxOX2k3ZFJveE5QdUM3bzg2dU5VMWV5bnVrSjNPaFVLN3ZkcFNVVENDcThGWEhQTkVzRFdmNjhUV01hY29wZVZWc2Uxc2toTnhsRlBhSnlpWDRYZlpNaXJoWEdsdXEzcC1fckxtc2JmU0JyRjlGdWcwN2J1bWE2Vlhfcmo5ZWxEeTlQbFc2bmRBY2NsblZDZlNLNHZFNkU3ZmZBQkR0eHVXVmU2U01GZFQ0bVlzQ3dxMG93?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 10:57:34 GMT",
-          "bias": "bullish",
-          "score": 3
-        },
-        {
-          "title": "SpaceX denies report that Iran used Starlink in attacks against U.S. - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0lGZ2x0YXZLeTRTdE1zN09yX3E5enVIX0ZnUmhUVDVfMlVNeVpqUmlxN3ZLZFM1X2hfZGl0MVZmV1ZQZTFoUkpFNDVMM3E5bVhpZTRWdWZ5SVQtTEx6UFBGRWRkNjM0b0hvbnRpNzJscmVLMG95Mk1vUGt0YW1DQmxxbTZzUEVVOFJWdTVGNThiLU9G?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 02:30:00 GMT",
-          "bias": "bullish",
-          "score": 3
-        },
-        {
-          "title": "Iran Strikes Six Ships Repeatedly in Strait of Hormuz, Security Data Shows: 5 outlets compared - NewsCord",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWHd4VWY2RFplOUlkLUVOLV9KcjI3Rmg1b2lVSnFFNmVnQm9hQlU0UWRZeU5PTHpEektVaXRHR1p3WnVpRzBuV3lvZ3FkbXVEcW44eGwzdlhqeDU2VjdPdGVYV0lSbWhTNF8xQnZRMTYtaUJ2eU1LeGpBX2FnakdEUHJ0ckxSbU44VmFwNTFteGF3Q0hZY0t6R1NtVmdKLTl6ckN6X2piLWRwYTVUTnl2ZERJa2hNTmdWU011QmE1bWp3TXRKTVBkODNfR3RQZENpVHMxSV9DSElySzBuSW9xeg?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 11:25:49 GMT",
+          "title": "Oil Futures Gain as Market Adds Back Middle East Risk Premium - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJjU0hoM3FjSUxXZWpodnVNbi15TXIwQzBTd2VEQnFBSGxoVTNXbDNidGk2X3hiOVdlM0Y4cE4yWW1ZS29lM3p3WnphVG1GMjFXSm5JM25ieXlnNU5zQjNHeVVPakUzWWg5bGo4LUl2OEZlajZXTVFjS2xRclJINGJZUEN0aWpXYkh1X3oxS2I4dmJYLVpiQjdOS0NTcEU?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 21:10:00 GMT",
           "bias": "bullish",
           "score": 3
         }
@@ -64,59 +64,59 @@
     },
     "XAUUSD": {
       "label": "Gold",
-      "signal": "BUY",
+      "signal": "SELL",
       "strength": "HIGH",
-      "net_bias": "bullish",
-      "net_score": 9,
+      "net_bias": "bearish",
+      "net_score": -21,
       "counts": {
-        "bullish": 8,
-        "bearish": 2,
-        "neutral": 30
+        "bullish": 5,
+        "bearish": 9,
+        "neutral": 25
       },
-      "n_total": 40,
-      "why": "BUY bias - news flow is bullish: 8 bullish vs 2 bearish headlines (net +9). Main drivers: 'What a wobbling stock market means for Fed rate hikes - Axio' (-); 'USD/JPY forecast: US CPI and BoJ rate hike expectations put ' (-).",
+      "n_total": 39,
+      "why": "SELL bias - news flow is bearish: 5 bullish vs 9 bearish headlines (net -21). Main drivers: 'Gold price forecast 2026-2027: Fed rate hikes threaten recov' (-); 'Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gol' (-).",
       "headlines": [
+        {
+          "title": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery - Beinsure",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 09:55:50 GMT",
+          "bias": "bearish",
+          "score": -4
+        },
+        {
+          "title": "Gold Price Forecast: Fed Rate Hike Bets Keep Pressure on Gold - FXEmpire",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaDJtU3IwRExDaWFIZ2NfckJWenBRQUl3TEJSVmVvaTAwQmhKMHdGb3p2Mjk2U0Z3VHJRS0o2a3lpeGRQeDE0eE5iNWxjU2dJQUIwQmpJd0hXRnlMbnZyUkhyWXdfc3hiNWEyZ2JFallDcHFET0xZZldmMTI3RklxX3Zta3NMVkpBZHlQOWVYalJ3WWRKaUttYS1Rdk9xaU1KLUdHRGtWU2gxRzJyVEFxTg?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 13:33:33 GMT",
+          "bias": "bearish",
+          "score": -4
+        },
+        {
+          "title": "Betting Against the Rate-Hike Narrative: Traders Place Large Option Bets on Fed Rate Cuts as Early as Late 2027 - \u5bcc\u9014\u725b\u725b",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkh1Q3l0c3NpM2ZvZ1pzQkd0NUg0RHZCZGc5TWFBSHhoTnNXN0tnUTFWb1ZscnQ5ZmtEYm82cDduYmJtZTc4VlRRNnVxQVBKM0tUbFBiYkV4M0k2ZUlNbHozcVJqNjZjRzNEX0M4TUgzeENNMlBpRl9VMURMUGpnTWNob0d2c0tGUTByWWt0c0RDNDBxZjdTQ1Y3VkQyYnZfSmYxTzVYQm1TY05vN0E?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 23:50:06 GMT",
+          "bias": "bullish",
+          "score": 4
+        },
+        {
+          "title": "Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtTGxONTc0SjhKVUY4SlZiZnR4OHFZbnJXeS1HS2FRLS02U1lyeW9yS0tVQ1JtaTVuR3REWkloMkVzZFg2M1IwV0hHWnVFMW9yUjRGdG00SVhpcFpGYk1kNGNLOWRZWnJnYkI3azNLVE00bEFvWUE?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 23:35:00 GMT",
+          "bias": "bearish",
+          "score": -4
+        },
         {
           "title": "What a wobbling stock market means for Fed rate hikes - Axios",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 16:56:31 GMT",
+          "pubdate": "Mon, 30 Nov 2026 18:26:31 GMT",
           "bias": "bearish",
           "score": -4
         },
         {
-          "title": "USD/JPY forecast: US CPI and BoJ rate hike expectations put 159.00 in focus - www.equiti.com",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcU05azN1dnhJSjVtOHNoQjdFdTVwVlNNb2g4c2pHUFRuQ0hfTUlmU2lrQ2REZG93cHZSUGVrTGxTajIxNFpEcUxHTldjdGJ6cktuOTBEWjFWRkpPaVRLTThmZllXQ0F1VkJZbHVJSFZfVGlBbUM3dEswZV9HZHBfQXdCMk1Ld1pnRjVlQ1JFQVQ?oc=5",
-          "pubdate": "Sun, 29 Nov 2026 17:15:44 GMT",
+          "title": "DXY Forecast: US CPI, Fed Rate Hike and Dollar Outlook - www.equiti.com",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanlMR0Q0LVdrcEdQLXNZMENRakU1STZrZTlzOTJmV2VnSVdzd1V1YURUSnhNUkhKMXF5ZlFLejVfa194NEQ3M3FHai11V2JzYnpfQXg3UE5iWnJMT3ltLTZJSlJaVllsSWZ1VzViYU4tbklOVGNFZ3F5UXV3blZYSEw3eEl2aXdRbGZZMy1sVkUxM3dybTFpZEIwSkZBZVBfa0E?oc=5",
+          "pubdate": "Mon, 30 Nov 2026 22:08:36 GMT",
           "bias": "bearish",
           "score": -4
-        },
-        {
-          "title": "Is Gold a Safe Haven? How Gold Moves When Markets Crash - VT Markets",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSHhZWFpJSG9hWV9hSERYdWpucEQ1RG9rdnpUcVpQeWl6dFljRFBYS05XaEZIUWQyV0JnMWlPblRRekJjM0ZSTVJLUE1oYnJ2Q1BPaFNqZzQtX2xrSHpmaVM5NzZGNHZLTnNLa1lRVGcwdnVGSnZJaXhEN3p3Wl91czk2ZzQ4VHk5dkQ1WTE4QTBJMFdNM1JOaHBWcXRzRFk?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 08:01:22 GMT",
-          "bias": "bullish",
-          "score": 3
-        },
-        {
-          "title": "Trump's baffling Fed threat could be gift to Warsh - Awani International",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVm9GQTBSQ3pkS2tBSGZteTVUdkZMMTFudDFyVW05ZVhqbWd6aXFlTm8zX2s1b0JZLUZISmo5bXBMb19uNDdJTkxRT3FLMnd2bVB1eXREOGY2MkEyeW9jd2NFQUVLWC1jcTVXOE5GcHBDVC1Ld1FGTEgtUEpQdlA4Zkd1T3BERWJmT0RyVDZsMXlEOFlaTVlFd2x6RzVHQQ?oc=5",
-          "pubdate": "Sun, 29 Nov 2026 06:48:03 GMT",
-          "bias": "bullish",
-          "score": 2
-        },
-        {
-          "title": "Germany annual CPI inflation holds steady at 2.8% in November vs. 2.7% expected - www.tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSlBVcDBtNnhkTjludzlEekYzQ210ZE5Rd1RXM3lCOUJ5U2Zua1pmSDd2R3NBZDRFNWp3YW9ub3lfNzlCa2djMUVoUFplNkdiMTJkZE85ZlBrNndTanN2dVA1dkhRTkR6UDVEdUZVcjVLamJ6LWdXQnBzdUFwdmdZUFBYek12Ump6SEtZSWFXSTN2TXFLMF9aVU54UUQ2bVpBbncxMUJDdDJHZWxiazZ3b1FfSWxQUmxKQzVsakpNVC1vQU4yalJtbXh0MFB2RVd3YmdhSUZFTUZjeU0?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 13:28:10 GMT",
-          "bias": "bullish",
-          "score": 2
-        },
-        {
-          "title": "GBP/USD, GBP/JPY, GBP/AUD: Sterling Eyes UK Inflation Catalyst - FOREX.com",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSmdPTnl1Z1IxaENpY1dsZEVKaWJ1QVFHUEZFczYzSGQzWVlBV1JMV1NZdk1uSXFZel9TaTFPdTlXQlJnOG5wYV9XTzhIUkxLWGI2NFp6YzlpN25leVdMZ19PTWItNWRXd3NDblZmX1Q1SVp3Q1R2b2dMazFYal9YcFZXNXBEQkNydHYtYXdLVmotN3RxbzhvSTJzVG9LcW5pQm1aazZGT3U5UQ?oc=5",
-          "pubdate": "Sun, 29 Nov 2026 17:56:03 GMT",
-          "bias": "bullish",
-          "score": 2
         }
       ],
       "source": "lexicon"
@@ -124,16 +124,16 @@
     "EURUSD": {
       "label": "EUR / USD",
       "signal": "SELL",
-      "strength": "HIGH",
+      "strength": "MED",
       "net_bias": "bearish",
-      "net_score": -18,
+      "net_score": -3,
       "counts": {
         "bullish": 1,
-        "bearish": 7,
-        "neutral": 32
+        "bearish": 2,
+        "neutral": 36
       },
-      "n_total": 40,
-      "why": "SELL bias - news flow is bearish: 1 bullish vs 7 bearish headlines (net -18). Main drivers: 'EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed H' (-); 'Eurozone growth likely above forecasts this year, says Lagar' (+).",
+      "n_total": 39,
+      "why": "SELL bias - news flow is bearish: 1 bullish vs 2 bearish headlines (net -3). Main drivers: 'EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed H' (-); 'Eurozone growth outlook improves on AI investment, manufactu' (+).",
       "headlines": [
         {
           "title": "EUR/USD Weekly Forecast: Euro Stays Cooked as Hot PCE, Fed Hike Bets Keep 1.0886 in Sight - FXEmpire",
@@ -143,37 +143,16 @@
           "score": -3
         },
         {
-          "title": "Eurozone growth likely above forecasts this year, says Lagarde | Gulf Times - Gulf Times",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmRJbTZ2Nnc2U1haUmdmbjZ0SldzVERVWnVIS3AxS2g5aVE0NWNzU1dsRDM5Y2xkUlRKX3p1Xy1FRGs1T25oZ0R5WTVhd3ctXzhrUHFtRV9SZjdndWxMbXdIbUt2UUdPX3BZV3NHNm1BRkJCYmhUamJKRWdETnk1eDdHXy1BbkJRN2V0SGs2U0habnZXNE5QZ1hiZVkyY0V5RVo5Z0tycnFPOG56RU1oRGhB0gG3AUFVX3lxTE1nY01GcElxTzB0dEc1YUVJV2lzVksxR0Nmb2FKZDN6Vjl4T0MwZ0RVNHNqdjRCbmlFV2FvbUxyWWpKdTRQODAwLTBROUItOXNYRmJydWRtb2t2SHVCMGwwekpvWTZ6NURkeXFaVTdtTWNrNlFHM3BNek5FenRRQmFBTUIzWXFxTWM2Tzd2elliMGppNW1PRFZHY3g3dnBvUGJnUW5aYnBXS1NDVHVab2d1Y1VoRGhubw?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 17:00:00 GMT",
+          "title": "Eurozone growth outlook improves on AI investment, manufacturing demand: Lagarde - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQS19lWDYxX3MxbkdTT0x1OU9PTGEtUlpJd3RhcmN5bWllY09oakhpZm51bmM5MkMyb3dUZjBfOS1sbEF3MDFhTGFCQXJFNGJPajZSNVpCSDJjQmNKd0JHdHF1eGNBYWdOaFRuek4xX3MyRVFac3BIRFNMYmxqdG9HM1VtQ1ItanZNaXVlLVh2dUkzamRGajR5WUJvX3U3TFh2WVlSS0hJYkU2OVFXaERqdGN0RFZHV0FSNHI1TTZkUmNJSXkwb2pnWW1ITWZfM0JfLWxLdDBTV0hHd25GV3JLUlU3US1wTDM4LUQwWC1vNXlrU1dxSHk4?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 09:38:55 GMT",
           "bias": "bullish",
           "score": 3
         },
         {
-          "title": "Global central banks pushed back into rate hikes amid energy crisis | Daily Sabah - Daily Sabah",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM2JGc3ZGSGxleGZoZEJFYUZPUDJ3aHBpUlM3bmQ5VGdYYmhyQkJuVEZDbGdKUG1CTzVza1g5dHF4cHpCZDZfVGpDZ1UzUkZpWlF1cXJOVy1sSHNpQUVEcU40c2RZZ2I0NmFhTXNvYVlpU0l5d1BRcnNuVmpkSGc0NnhoekxCdFFOSW9DM1BFcE1mZzBEcVpwY2E5clZMY1BFUERZTDRHX0djbjNRdVBFNVZabm4wd9IBtgFBVV95cUxNM2JGc3ZGSGxleGZoZEJFYUZPUDJ3aHBpUlM3bmQ5VGdYYmhyQkJuVEZDbGdKUG1CTzVza1g5dHF4cHpCZDZfVGpDZ1UzUkZpWlF1cXJOVy1sSHNpQUVEcU40c2RZZ2I0NmFhTXNvYVlpU0l5d1BRcnNuVmpkSGc0NnhoekxCdFFOSW9DM1BFcE1mZzBEcVpwY2E5clZMY1BFUERZTDRHX0djbjNRdVBFNVZabm4wdw?oc=5",
-          "pubdate": "Sun, 29 Nov 2026 11:32:56 GMT",
-          "bias": "bearish",
-          "score": -3
-        },
-        {
-          "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets - The Mighty 790 KFGO",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQY1JWU1M0UE1ZeWg2bDJVcnVGRnhybXdCUzJDMGxSMkZNTXR3STVLeVByVXFDenpWYzNPdWtKOXlocVRCX0k0WFQ3am1kbFNXMmJtajQ4VGFlaVpyODI1Tm9qOTRwOUNWZThHTkRKZmk1dTlReXVidEVTWVFUS0ZoZ0c2MUdNYmNIei1VMmo3el9Tc3VI?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 06:52:45 GMT",
-          "bias": "bearish",
-          "score": -3
-        },
-        {
-          "title": "US Dollar: Fed hike bets support year-end strength - MUFG - www.tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaE9uUUpZR0NBX3R4N0dheUtjZ3JKNklDdFhER0w5X2xTLUhJcUZmZ2htdnhrQllzS19rSjFmMEQxRFRfVEk3RXJVTWdyN0tKRjR1WFc4d2p4MG5PVW41VS1GeHlLTUpXMnppSk80RGMzRWZFQVdmUkw3VzgxMERnV0NBbXJzQ3JkZjNmNjJJS0FldVVhTlBiSDlsWVBqZEV1QmJWLVB1aGpiOVUtRDNieUxQc1FjVGVjMmM5NQ?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 13:22:10 GMT",
-          "bias": "bearish",
-          "score": -3
-        },
-        {
-          "title": "US Dollar: Jobs data to sustain Fed hike bets - ING - FXStreet",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWd3T3RnSnVzbkxkWVkzaW4xYjBBUkozeVVzN1Noc1FOcHBKYzZoY29oRkFSMFEtY0pJdmREaEVsTWhPQU5tVEZpbkRUU1JZVjBINnVCSnVhOHR4aEpiWHpuc0lwQmJFekxxbVBZUTgtNlB1cGZweEVLOF9QTFp1MjZuaEtuYmRfSWJRdUozWEdqbmt5SHc?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 12:23:31 GMT",
+          "title": "Dollar rises for fourth day on economic data and as oil prices jump - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeld2LTNXNUtDZXYtTE1vWVhPdC10VkhSMUZSdWM5NlJRa1FsU2NqUE02d0Mta0ZSc0JPRVh3alBrcnlQWU83eWtVbjFXR1ZHOGV1cXBtUWlWOFZJUHVBSlAwOG5GdFlpNDIzbjg1STB2OEU2V3Q2WTJGOWhLdXZvbHd4N1bSAYoBQVVfeXFMUEFrZlZGRFJVZlpiMllCMTNtVnBsclZDVjEta0YycFVLZ2JiNVlWSGRhZVB6LXNoTjVaVjdnV29WUV9zLTZhLVN3RFRBZGg1MXR4M0hQMnJLX2ZYUmxndkw1VkVtdWxQQ2k0LWFsWkRfRkU4ZzFKTGZPY2VEWVZSNzZaZDhYcmZKNjNR?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 04:55:00 GMT",
           "bias": "bearish",
           "score": -3
         }
@@ -185,14 +164,14 @@
       "signal": "SELL",
       "strength": "HIGH",
       "net_bias": "bearish",
-      "net_score": -17,
+      "net_score": -29,
       "counts": {
-        "bullish": 4,
-        "bearish": 8,
-        "neutral": 26
+        "bullish": 3,
+        "bearish": 11,
+        "neutral": 25
       },
-      "n_total": 38,
-      "why": "SELL bias - news flow is bearish: 4 bullish vs 8 bearish headlines (net -17). Main drivers: 'XRP Bucks the Trend as ETF Inflows Rise and RLUSD Supply Nea' (+); 'Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record - Bit' (-).",
+      "n_total": 39,
+      "why": "SELL bias - news flow is bearish: 3 bullish vs 11 bearish headlines (net -29). Main drivers: 'XRP Bucks the Trend as ETF Inflows Rise and RLUSD Supply Nea' (+); 'Wintermute Sees Bitcoin Stuck Near $60K as ETF Outflows and ' (-).",
       "headlines": [
         {
           "title": "XRP Bucks the Trend as ETF Inflows Rise and RLUSD Supply Nears $3 Billion - Benzinga",
@@ -202,39 +181,39 @@
           "score": 7
         },
         {
-          "title": "Bitcoin ETF Outflows Hit $5.8B, Beating Monthly Record - Bitcoin Foundation",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTZReGdkU0VVM1cxWkhXZ2Fla0xEdGJtNTZBMW9iOGxIQUtaZkdsTmpzMUJhQ1lyc3JLeUpGUXY0blZTQ2I4Tng0UHM3YTQtcGptQmlwQzlPRmZMZ1pDdGxBYlpveWE2emRYUmZNdzIxQmZyWm4tcl8yLUlPY3RmLVpVUnBKRXNvQmhReDAyYWpGTEV2SG8yaU9XYXJ4NmhtUmdkXw?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 15:10:26 GMT",
+          "title": "Wintermute Sees Bitcoin Stuck Near $60K as ETF Outflows and Shrinking Stablecoin Supply Sap Demand - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3b2lkY1Q3ak5ZRUd2WlJZMDRoMFRUN0xqVkp3LU50aEhsVEgtV2lXbU5uMnNxQ1FZc3FQcHdFM3hCRDZSRnNINmtVdm9OQW9oOWdKaHZvVXNDSmVwTTNuSXREbkZ3NGlXajBzRW9mSDFENEY5b3c?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 13:05:00 GMT",
           "bias": "bearish",
           "score": -6
         },
         {
-          "title": "Crypto Today: ETF outflows accompany Ethereum and XRP consolidation as Bitcoin risks further losses - www.tmgm.com",
-          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXRkdTdxcmZWNVBsay0xNnFTLWNGQl9GSTZHRnVIaWNMLTVPVmRHcU5oMGxLWFZqRmM4YVgxSWNEdmpfR1pZVGJrb2ZRUjNuYkVfN2l5MjBqS2NaQW52TVhVVGFreWdLOVR2Y2VWS3d4eEFub3NaTmZrQU9naDU4NzdWMmRMTV9yREtRVkZVa2ctQzV0bnRmbUFUdzVzRjRuMlVfaXIwQWg1a3dDc0IzUmt3VER1c01fSnBDeTQwUXhyZExjTmZ2TXkwSFdQVnFRYTFyUDFXdEVQei11SHlqX24wTnpuNklqSV9OeERR?oc=5",
-          "pubdate": "Mon, 30 Nov 2026 10:36:56 GMT",
+          "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGJBNG81TFkyOFA2TFFjYVRhYTJOamM2bXdpOGRsMVh1RGdWRjZ6YW1qamZCRVBfcGFKMU83TWFkdWhEbWc3aWxiM0ljN0xrUDRzUk9MVVJiNHBmdDA4YWVnR0VjR3UxaG50UkFIdlRQVHVQY19uMmFadDhoRENVXzVucmtyS1Z4NUJqVC1vNk5vazFtejA4SzVFODBhbWw2U2lwWERQYzZEMkdXY0w1OVdvTjhndUNvQWhjMExWYk1DRlU?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 08:49:40 GMT",
           "bias": "bearish",
           "score": -6
         },
         {
-          "title": "Bitcoin ETFs See $1.64B in Weekly Net Outflows as Negative Record Looms - CryptoPotato",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT01uTTdueTJ4SzJHOVptYnZQby1iQXpUZ2xEd0JYRWEwVVVETlZ0N2R5UXUxQzYtRG1MTmtTVUZzR1htNVhocmM2RURibUVUX3hyUDk3TTVPdXUtaTluUTNfZDZTSkxFSG1LN1FVSGNqYW9YbFVQREh5Sk1WalZxWkt2aU1PU3gzZFNoVUZQbTNGZVlqT2NuYXRqVWo?oc=5",
-          "pubdate": "Sun, 29 Nov 2026 11:35:00 GMT",
+          "title": "Key facts: BTCUSD Gains 2.5%; AI, ETF Outflows; Strategy Sale Risk - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcTBrcmZVQ0NjekpSVExjNHVhRml0ei04cVRINFJsVDl3RzlrRy1iMndyRWw0REpldWxMNzRudHZyd0d0bWJNWUh6d05Bd190emc1azhweklObnk0RjN0LW12b3NDV28wZkpHVUlFMDQzRVVnQWw2cHhZY3VJM1Rjb1hJMzB1WmNMT0RkX19HR1R1SlVXN2xGZGNNZTI2d1hRVmc0QTVXcjhVLTcwTTJvekE3NkFKSzZSVjVoaFJHc08?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 12:00:00 GMT",
           "bias": "bearish",
           "score": -6
         },
         {
-          "title": "Fidelity\u2019s spot Bitcoin ETF records $20.8 million in net outflows - Crypto Briefing",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KYm85U3dGMUozQ2lKZHk0c25qVkw0eTRRUW5sT2Q0TXV1OEpleEYyZlAxYTM0d2ZwRHJKcDZPcHd1ckRtYlgtaDVtT1NPN3p6Qkc4NVVONWtnNVZJU1dCSGs4dlowY0FKcF90TDAyMThObWNp?oc=5",
-          "pubdate": "Sat, 28 Nov 2026 08:04:51 GMT",
+          "title": "Crypto Today: Bitcoin faces risk of further losses as Ethereum and XRP consolidate amid ETF outflows - www.tmgm.com",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNThfZWtUbDVsZTV1Q0NIdkEtSVd2dVREYkJieUxaRXhWR19GUXh6OVZ5WmM4Wlhzb3preE1EMkRoOEdpT2VQSF9Ib1BTTjhMRGdxdmlNNUhoOE8xQ2tFVExfU2FlT1dCQWNGMzRBTHdOUDFjTTNPbktseW14YXU4djZFck5acV9ZeFFJems3SlJDRE9EQVhITG55MjF6TVlSdXNGLTg2WW5PSkdaM1VWZUt2NG9UZkJ4VVNOWXVmSElIdUJhVmh5cEYxMDdPTHNZTlI1MS16WHpBdFZ6Z1FrWDdqX21RRm1nT2tfRnBIS3g?oc=5",
+          "pubdate": "Mon, 30 Nov 2026 10:05:27 GMT",
           "bias": "bearish",
           "score": -6
         },
         {
-          "title": "Aon Settles Its First Crypto Insurance Premiums on Solana, Signaling Growing Institutional Adoption - Tekedia",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa2dsbVgzSWVuUnE4S0poekM3X0JLWU0wcjJDYlZ0Mk1ma0VrY0VtdGQxeUZaanV1YUs1ZEwxTkN2T0hCeDNFR2E0YjE4bnZ6ZmtnX29UQ1VTbzZaVzl4M0hCeElfR2V1RlBmQ0hGVWpOM0EtbENUN2hpNjhwN09TSnBORWxWMXFPLVdfRlh2RWFXYzlKaFBBUTVYZ1VmNFdoSHM0RnF6Vzk4YVc5Q21xdFU2OTZZT2FydVBZTkw3NzM?oc=5",
-          "pubdate": "Sun, 29 Nov 2026 16:31:54 GMT",
-          "bias": "bullish",
-          "score": 6
+          "title": "BankThink Crypto will continue its rapid expansion, even under a new Congress - American Banker",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeDJQVHMzM2NkUlZZTThQQWFGcEFFeWxzdFBxMGlTam1SZ1F6d0lVZFZ0emlwTEUycFJPdkJSeEZINDgtMDh3RGJycUJ3UUxyUHMwaG9heHZMbWNhTkhRbUdmWnlaQjBKdUdPQjRUOUpiZEZ5Y3BQaHNPV0k4WjlRQmdFN2J6VTVyY21mc29WekJEYVlGSE1fV24tT3JidHpONU11NTlEd1g?oc=5",
+          "pubdate": "Tue, 01 Dec 2026 12:30:00 GMT",
+          "bias": "bearish",
+          "score": -6
         }
       ],
       "source": "lexicon"
