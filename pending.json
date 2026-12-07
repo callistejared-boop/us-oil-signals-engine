@@ -20,22 +20,22 @@
     "invalidation": "15m close below 3763.39 voids it \u2014 bull FVG mitigated."
   },
   {
-    "id": "EURUSD-2026-12-07T04:00:00",
-    "symbol": "EURUSD",
-    "created": "2026-12-07 04:00:00",
-    "direction": "short",
-    "entry": 1.08301,
-    "stop": 1.08328,
-    "target": 1.08196,
-    "rr": 4.0,
-    "confidence": 94,
-    "prob": 75,
+    "id": "XAUUSD-2026-12-07T10:15:00",
+    "symbol": "XAUUSD",
+    "created": "2026-12-07 10:15:00",
+    "direction": "long",
+    "entry": 3797.8,
+    "stop": 3791.93,
+    "target": 3813.9,
+    "rr": 2.74,
+    "confidence": 95,
+    "prob": 76,
     "reasons": [
-      "HTF bias {'1d': 'bear', '4h': 'bear', '1h': 'bear'} (weighted 6) [+30]",
-      "buy-side liquidity SWEPT at 1.0837 (12 bars ago) \u2014 stop-hunt reversal [+12]",
+      "HTF bias {'1d': 'bull', '4h': 'bull', '1h': 'bull'} (weighted 6) [+30]",
+      "sell-side liquidity SWEPT at 3803.2 (0 bars ago) \u2014 stop-hunt reversal [+12]",
       "entry FVG born of displacement (impulse leg) [+8]",
-      "RR 4.0 >= 3 [+4]"
+      "entry FVG overlaps order block [+6]"
     ],
-    "invalidation": "15m close above 1.08328 voids it \u2014 bear FVG mitigated."
+    "invalidation": "15m close below 3791.93 voids it \u2014 bull FVG mitigated."
   }
 ]
