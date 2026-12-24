@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T13:00:15+00:00",
-  "asof": "2026-12-23",
+  "generated": "2026-12-24T13:07:58+00:00",
+  "asof": "2026-12-24",
   "source": "Google News RSS (negation-aware headline sentiment)",
   "symbols": {
     "WTIUSD": {
@@ -8,49 +8,35 @@
       "signal": "BUY",
       "strength": "HIGH",
       "net_bias": "bullish",
-      "net_score": 21,
+      "net_score": 10,
       "counts": {
-        "bullish": 9,
-        "bearish": 2,
-        "neutral": 28
+        "bullish": 5,
+        "bearish": 3,
+        "neutral": 22
       },
-      "n_total": 39,
-      "why": "BUY bias - news flow is bullish: 9 bullish vs 2 bearish headlines (net +21). Main drivers: 'Oil prices up more than 3% on escalating Middle East attacks' (+); 'Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Suppl' (+).",
+      "n_total": 30,
+      "why": "BUY bias - news flow is bullish: 5 bullish vs 3 bearish headlines (net +10). Main drivers: 'Iran's Oil Blockade Could Reignite the War, DBS Warns - Crud' (+); 'WTI slips to near $80.50 as US restraints Iran strikes, risi' (+).",
       "headlines": [
         {
-          "title": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-          "pubdate": "Tue, 22 Dec 2026 20:54:20 GMT",
+          "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns - Crude Oil Prices Today | OilPrice.com",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xfRTZJRi1CUzhLTnNHZ0FiREYxS0VNLTJCQ19jamxlYmdXa0h4Z0pEaU1Ub3hKTUFuUDJxTzMxa2lqc2hPZElVeEJ4SERCODJHOWczVnducS12RkdDcDhOak1iTW00cF9JV0xFMlZacTdpLUN0QUUzMl91QzJpcU1zb0xJQnpSVkRhZzI5V1Q4eWY0a1Fna203WS15VmpGOXYwVG5tX1gxaU3SAbABQVVfeXFMUHhYOTlTVTRaR0JOWklRdHc0a2RBQk5xeDQwT01oWlNKMEUzekpIV2gwWVJzTXRfdWNwSUp0bjJ3NXljNkxqaXRjMmtraUN1RWxlTGtXRW1aOFpwZlg4ZThOdmliZHk0bnBMLUNYWjZVWU1kblZrYmVOVzU2M204WFFtWHlseXhEOF84R3IwNG1tc2REM1FPSm9BTFplVk5VZnlRTG1UYkx5LTVzSmI1U0c?oc=5",
+          "pubdate": "Wed, 23 Dec 2026 14:00:00 GMT",
           "bias": "bullish",
-          "score": 6
+          "score": 8
         },
         {
-          "title": "Oil Holds Surge as Pick-Up in Vessel Attacks Endangers Supplies - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlZWdnl1dXhXRjNEbHlfNVAwcnN2TGFJY3dVUF9LNlJxTENjQkZjNjI1eFNsTFdLMTBEaGdWTm9SLURSLXZOQ1lvSC1xUEJ6aXUwd3dvLXR3RGhzZmYyLXVOTV9SQ3NnMDRLMTRQbjB3elBTZjN5dXFDQW84M0dpOWp6Wmt1NGpKcWQzY0M3WnV5TUMxM3JHc0JhdmItdw?oc=5",
-          "pubdate": "Wed, 23 Dec 2026 08:59:46 GMT",
-          "bias": "bullish",
-          "score": 5
-        },
-        {
-          "title": "Oil Prices Rise as Middle East Shipping Risks Escalate - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
-          "pubdate": "Tue, 22 Dec 2026 20:15:08 GMT",
+          "title": "WTI slips to near $80.50 as US restraints Iran strikes, rising crude stocks - FXStreet",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0xlUkNQRk5kSzNpRDlaWnRjeWZHSUFJOHBQc29TcnZ6Z3JIZ00yaGZrcDFxSFM5LWpRS0dsMGlRSU96bnBVaUE3cmdFLWVBMzZQaU9HUE9MamtaRkdDSXZ1QzlLMV9idHlnRkQ1NkNucVdTVHp4QVpHMTBsZktyTklnRUhIQVJjcm11Ulh6czRFZXVEZUtFaVF6dGY0bU9oX0QyVmJ3MHVLN3BzR2s4MTRoZ2JCQQ?oc=5",
+          "pubdate": "Thu, 24 Dec 2026 08:06:31 GMT",
           "bias": "bullish",
           "score": 3
         },
         {
-          "title": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPamVKWXZBNmdobm9qMXczdnUtRVBqM3g3R2paZUVpZnhZLWdpLWdCcVpxTzVtLWlPYjB2OE1PdGFqREZ0cE01QVJ2UjNHNXZ0NEN3VlVXQi1DdEN4aU94TmFoOHlYak5BcmZiUnQtbmlmTUV6bS1sSk9tVWZPZnZySDFqUUdhdUZiT2xsclFhRHpkRDlIb0FkeUN2N1BHRm1HWm9mVGZfQmYtWVd2Zm1ZUk9jMGRRbFZCMnB1RlRQclRJYmhkNWpUZA?oc=5",
-          "pubdate": "Mon, 21 Dec 2026 11:11:00 GMT",
+          "title": "Oil Price Forecast: WTI and Brent Slide as Trump Eases Iran Fears - FXEmpire",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXNOdEw2S21FbGExWC02Q1RSR01mem9MMEp1eGxTM2djeF82aTdZdmV0cEdjVC1pRzRncG9ubzZ2R2xheWRFaFBCYUx2TmZoRUtSTi1sMUZIOWxadlpoZU9HR1AxN0JuWTNka25QSVpKSUltNjNJSVA4c1NpcUo1TEJ3SHAyeFo2cGNKT0FMRjNSZnJEbDJtbGNJcDc3V1gwTDNJWWlMWG5ENUVBblZVU1FVOFZqZw?oc=5",
+          "pubdate": "Thu, 24 Dec 2026 06:50:37 GMT",
           "bias": "bearish",
-          "score": -3
-        },
-        {
-          "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
-          "pubdate": "Wed, 23 Dec 2026 08:43:31 GMT",
-          "bias": "bullish",
-          "score": 2
+          "score": -2
         },
         {
           "title": "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com",
@@ -58,6 +44,20 @@
           "pubdate": "Tue, 22 Dec 2026 21:00:00 GMT",
           "bias": "bullish",
           "score": 2
+        },
+        {
+          "title": "OPEC output seen falling to 21% of oil market as war reshapes quotas - Marine Link",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS3lrZ3lOZlROWGNEdTJBYU9EMUk0WWJxeGZLMXhzeTVTNE92XzFrdjJRc3NGRnNERm1SNDNhQUJIMFFSZkVadVZIOS1OdHhoaFd3dUdaR0kwRmN4Ujc2SDg1VV9wUVVtTXNDX0MxeDllQmlXczY0X0k3QTF1TUl1RTdDcFotNUVMMDg4NlpNamJHRU13WjJaZkhDYWlRYUFscWJzczJwQmo?oc=5",
+          "pubdate": "Mon, 21 Dec 2026 15:44:02 GMT",
+          "bias": "bullish",
+          "score": 2
+        },
+        {
+          "title": "EIA reports a build in US crude oil stocks - https://www.engine.online/",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPamQ2RGhRRHFkdGs0R3ZSWFhreVVXUFltNEtDNklzdTdMcGp5Ujg1R3h4azN6ZHhwZFRXbU9pdElVX18zZnJnS0M0TWE4cFU2akplZU8yVW1oSElDOXV6OWY1UkpDdTVHdHBZYUxLSWhVaGZYWlo3bGJDNFNfTmEwZUN3Y2I?oc=5",
+          "pubdate": "Thu, 24 Dec 2026 08:30:51 GMT",
+          "bias": "bearish",
+          "score": -2
         }
       ],
       "source": "lexicon"
@@ -67,28 +67,35 @@
       "signal": "BUY",
       "strength": "HIGH",
       "net_bias": "bullish",
-      "net_score": 23,
+      "net_score": 32,
       "counts": {
-        "bullish": 11,
+        "bullish": 13,
         "bearish": 4,
-        "neutral": 15
+        "neutral": 23
       },
-      "n_total": 30,
-      "why": "BUY bias - news flow is bullish: 11 bullish vs 4 bearish headlines (net +23). Main drivers: 'Fed raises rates again under Warsh after cuts, war and infla' (+); 'Interest Rate Hikes, Cuts, or a Pause? What to Expect from t' (-).",
+      "n_total": 40,
+      "why": "BUY bias - news flow is bullish: 13 bullish vs 4 bearish headlines (net +32). Main drivers: 'Trump wants a giant rate cut even as core inflation hits its' (+); 'MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cut' (+).",
       "headlines": [
         {
-          "title": "Fed raises rates again under Warsh after cuts, war and inflation - qz.com",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbU9HTThZZjVZZkxMMlYxek4xXzI5bk5oVndIWkdoTENyWmhXVHVPcFRfNFBjREhzQnlWNkRtZldFNmNFS1RGbmhrWEF3UmN5eUhVakcwWjZsSU5zUmVkUzlNRFB4X0NSdkZITHhiZHBieU1UN3NvVXIwWmYzWXRoa3gza0F0QWVRSWo3Rg?oc=5",
-          "pubdate": "Tue, 22 Dec 2026 19:26:40 GMT",
+          "title": "Trump wants a giant rate cut even as core inflation hits its highest since 2023 - FXStreet",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOU1Mb2g1VXhnWUVxQU55SzJ1c0dIY2RESWxFNGVwMWtMZVkzNGtvb3p2TGxiei1iaTNGLUxWRjBMWTJRSW9EOExwTVFZeFhDOFhKNC00ajFHSXhoZmNvX0lBZ0dqOEhGVUxMdDF3VTR3UVFlazRQMkZGOHJPeEhOU3FoWnN4WkJhd1RPMlkyV2w3eHlKR3YzUThyaHY4WDh4LU9ZLWVKSy1fLTdGcmxDbGt0V1lHY0V5TGRRWUVSTVhEQjFt?oc=5",
+          "pubdate": "Wed, 23 Dec 2026 16:40:45 GMT",
           "bias": "bullish",
           "score": 6
         },
         {
-          "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the US Fed in 2027 - Morningstar",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZTNZTVNJUFNyVmkzTjZYbWFfcWdvVXJzUW9WODg2THBPUDhraDNSYzRPVElhNzRiLWJKZWFCWjNYN2loRDVLMlF6RnRLUzJGdEFkdElHWGppMUd3dGVzd21nM09yLU1jNG9KYWI0M2ZOT1k3bjd2bjQ5YURTWnZ5Ull5OVFYSU5BVTVlWEc2MUtNbUd0RWNpaWtDMUkwUkFPblFPVw?oc=5",
-          "pubdate": "Mon, 21 Dec 2026 09:40:18 GMT",
-          "bias": "bearish",
-          "score": -4
+          "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
+          "pubdate": "Wed, 23 Dec 2026 20:19:34 GMT",
+          "bias": "bullish",
+          "score": 4
+        },
+        {
+          "title": "Trump Says US Economy Needs \u2018A Giant Rate Cut\u2019 \u2013 But Markets See Another Fed Hike Coming This Week - Stocktwits",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmtqQWRTd240azliRVNFUGoxMnFySnhqd0x1Yl9tM0E4V1R5bEYzNDVXcHJkcHlpUUJNdEc3OE8yRngzTFFoTTU0Nzg2RDN2QkFGOHlkWDJnOTdWU1B6UVEyTm1aZWR4MWV4NE5LVVF5cmk2TWtKV3JpN2oySmZETUUwcklQTHY5Qi1DcTRvZFgxTDJOTTlHZ21abmwzWVFPZW9ZcUpQcHc3ekFIaXpWdVotd2Q5VlJkaTNmNW1zLUlJeWV6cWM3MEJ4RUNwSFhhVGJpT3V0YWUwdHJFOElYcnV3dG8zdDB6U0p4aE9ndw?oc=5",
+          "pubdate": "Thu, 24 Dec 2026 00:00:34 GMT",
+          "bias": "bullish",
+          "score": 4
         },
         {
           "title": "Trump Says US Could Make $20 Trillion Over 10 Years If Fed Cuts Rates by 3 Points: \u2018Serious Money\u2019 - Yahoo Finance",
@@ -98,25 +105,18 @@
           "score": 4
         },
         {
-          "title": "Trump says Fed should deliver big interest rate cut - Yeni Safak English",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGlweGpCVDc0TGp1b0xsXzF3bktZWHB4cUZvekZJQnowU0VrSUlFalQ1Wk10MGttTHNSS3c0aGR6Y2x1WXNuSXNXWkdyaFk3R2NOemRtZm9SbWR1RENSNW1Mc1Q0WmdPdlpxODkxUzhVQ3c3UTVhSlV2ZFVnZU84WVVMa0tkNEdSTFJRUWloYnhiZnpMOUVn?oc=5",
-          "pubdate": "Wed, 23 Dec 2026 05:24:43 GMT",
+          "title": "Gold\u2019s Safe-Haven Role Reflects Inflation, Rates and Geopolitical Risk - kalkine.ca",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZV9DbUlzTXZ1OVNtM2w1ZkhxdGFNN3NiZXEtS2g3dC1JQkdNeFdXekNnZF9LR2t0Ymd2MlZDdUlsRWhlcUlsclFmMFNCUzNYM1lBc0JwU1VoNjVnYW5vZnNRcW5ZY3kxMWI1dkFrdmtVdGZSS1YyM3c1WGdBZm9QbFZ0R29tQ1BPYllsUU9aQWJPbG9FdnoxSFNjX0E2MnZDbGFiUndiQVJsZw?oc=5",
+          "pubdate": "Wed, 23 Dec 2026 14:43:00 GMT",
           "bias": "bullish",
           "score": 4
         },
         {
-          "title": "Singapore Inflation Accelerates to 2.3% as Transport Costs Surge, Core Gauge Tops Forecasts - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MTFRYMGdaaEloYUNHdVYzazFGeG1rVXhRbHFvTXJHSWg0V3lXVmt2NGlCYVB3VTcwWnROQ2t6Ui1tUlhPeWlOc21yWFR2RUx5ODQxRFpOcXpydGVHajNBZ3dfSFZiUGRGV0NlckhzSXRRTkx4M1E?oc=5",
-          "pubdate": "Wed, 23 Dec 2026 07:26:00 GMT",
+          "title": "Gold Prices Stabilise as Traders Weigh Inflation, Interest Rates and Geopolitical Risk - kalkine.ca",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFkyaDdQaVlZMHRtcklPb2VmRlY4bGtUUUFnZ21ZYlVtWTBkX1VURVI3enF6UnZPbmRDV3F2LVE3YXUxcTJQM2tzdU1yV3J0dDNOeTRwQkFnUHh2WjdudjV6X205RTF0NHVEaWlUMWpqcUVLX1lnMXFWbkVIRER4UXlIUkJJVFc1SXlBVXpIZkpIZG8wV2V0MFM0bzB0cFRPZU1Ndnl3NjN4cHVpc1FMMmdHLUd3eXFxalpHRTV6WQ?oc=5",
+          "pubdate": "Wed, 23 Dec 2026 15:00:00 GMT",
           "bias": "bullish",
           "score": 4
-        },
-        {
-          "title": "Gold Price Forecast: XAU/USD bulls come for air ahead of critical US PCE inflation data - FXStreet",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR0FOdXlpYzFhLUdUM1VjRmN0ZlN1aXRtRUR0aWdDRTA1X2VFaVk0Q3RnT0tja3NzOENocW1IckZmZjJjaGRkaWFzQkc4S1V3NzhRYjRRcGNZbXFvUEtwR1RjMWY1Q1oya2EyaVBfSzBvZFY0cjNXQnZkaF95NWtmUkZCQXZPdmJ5bF83RTRZaUZCWjAyTVpEMVNlNlB6V2NBN1ZQdS1GTmdjWUtJWHYwUkFXZFBXYm82aml4dEQ2TV9VUXVZX1ZnSXk5WWE0Zw?oc=5",
-          "pubdate": "Wed, 23 Dec 2026 03:23:39 GMT",
-          "bias": "bullish",
-          "score": 2
         }
       ],
       "source": "lexicon"
@@ -126,71 +126,50 @@
       "signal": "BUY",
       "strength": "MED",
       "net_bias": "bullish",
-      "net_score": 5,
+      "net_score": 4,
       "counts": {
-        "bullish": 2,
-        "bearish": 1,
-        "neutral": 37
+        "bullish": 1,
+        "bearish": 0,
+        "neutral": 35
       },
-      "n_total": 40,
-      "why": "BUY bias - news flow is bullish: 2 bullish vs 1 bearish headlines (net +5). Main drivers: 'ECB raises interest rates to 2.75% as Bank of England holds ' (+); 'ECB Raises Interest Rates by 25 Basis Points Amid Rising Ene' (+).",
+      "n_total": 36,
+      "why": "BUY bias - news flow is bullish: 1 bullish vs 0 bearish headlines (net +4). Main drivers: 'ECB raises interest rates to 2.75% as Bank of England holds ' (+).",
       "headlines": [
         {
-          "title": "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears - https://internationalfinance.com/",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1d0dmpuM3VXNHlXM2p5TEFTdmFCUW1nTnRmRnFuZU1PdmRRS0lDOG1oVFdBQU15cGttNklBQ0UtN3N6eTZzMGhuYVZfMWhnZGwxYU5rbzlOUWxfZUdRbDVTTk1UbU9pOThmMU1VaFRGckF6Z3lEMnRrQjVHUTg1a19qSUNDQkZMRDRvWEdpSWhJNVRXeUZkTUo1OTV3VUVUV0M3OHVYbEJ6Nm5wNkpITEV4dmN2OXJvdFFXZ2l4cjZTaFotRHc?oc=5",
-          "pubdate": "Mon, 21 Dec 2026 06:44:18 GMT",
+          "title": "ECB raises interest rates to 2.75% as Bank of England holds at 4% amid inflation fears - megaproject.com",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMnVQOFc3V3JVbF9iY0J3aTc4VlROMlNqaEEyNUNaMmJpd08walZ3YTc4eWxZSmxuWkcxVElKclZ6UVM2QjlDdTFwSDJQa1lHUFA0enJCMmU5aVphZU1ERXZhMlRxMl8xejRNQVNMTmQ5c1VZa2RXTDBlX1Zwa2RsLU5QOHQyYVo4NnhEdlRCN0ZmbHhnQnBTRHJ3WGQ2UEYwNGpIajdqNUJEYUpyUUM1ZjFfM2lnRjdmVUNVbm1GZw?oc=5",
+          "pubdate": "Wed, 23 Dec 2026 01:12:00 GMT",
           "bias": "bullish",
           "score": 4
-        },
-        {
-          "title": "ECB Raises Interest Rates by 25 Basis Points Amid Rising Energy Pressures - FF News",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81aFJ5Unc5ckQ5V3c3YmFOcFE2WC11c0kxX25xTS1zaTRocHhCby1IV3o5aWs0RGt4OW1yTjFfLUdDNHVHdWlzS2k1THJRdzVSVklEVXk5RjZFcEpfWFQ1TG9XT3JaaXhxYmc?oc=5",
-          "pubdate": "Mon, 21 Dec 2026 07:53:08 GMT",
-          "bias": "bullish",
-          "score": 4
-        },
-        {
-          "title": "After Dollar Surges 7% in Q4, Gao Fu Investment Director: Hard to Break 110 in 2027, De-dollarization Remains a Concern - BigGo Finance",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CcGFoaUJ5a0RKQVM5RkxubUxCb2tNX0FvMTF4bF83akN2d1V2QmpyajFsVDJKSmFmanVxR3BKNE5OaEtOZ2JOb2Nwd3duQ1hzQ0xySG00U2V4bkZubVNDamhRbG9LX2xpRGx0SGowSWVRdUFCUGc?oc=5",
-          "pubdate": "Tue, 22 Dec 2026 22:35:00 GMT",
-          "bias": "bearish",
-          "score": -3
         }
       ],
       "source": "lexicon"
     },
     "BTCUSD": {
       "label": "Bitcoin",
-      "signal": "SELL",
+      "signal": "BUY",
       "strength": "HIGH",
-      "net_bias": "bearish",
-      "net_score": -10,
+      "net_bias": "bullish",
+      "net_score": 22,
       "counts": {
-        "bullish": 5,
-        "bearish": 7,
-        "neutral": 28
+        "bullish": 9,
+        "bearish": 4,
+        "neutral": 26
       },
-      "n_total": 40,
-      "why": "SELL bias - news flow is bearish: 5 bullish vs 7 bearish headlines (net -10). Main drivers: 'Bitcoin Crash 2026: Why BTC Has Lost Nearly Half Its Value a' (-); 'Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and' (-).",
+      "n_total": 39,
+      "why": "BUY bias - news flow is bullish: 9 bullish vs 4 bearish headlines (net +22). Main drivers: 'Bitcoin Steadies Near $47,500 as ETF Inflows Return Ahead of' (+); 'Spot Bitcoin ETF Outflows Hit $2B; Ether Sees Flows - Briefs' (-).",
       "headlines": [
         {
-          "title": "Bitcoin Crash 2026: Why BTC Has Lost Nearly Half Its Value and What Is Driving the Sell-Off - CryptoRank",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYWU5Wmlnbl9pSHRudUxMNld3V0JLNy1vWGtHeG5NSjdMMGlJcjdJUEIwMVZzSldJVm1lbTR4QkMwUzc0V0txaVJHTzFINUd0LTc2TkxWU0xkSkdLSzhKOElVakhUUjBaOW1DRjM2d1NXTi1lay1MZjV3ZE1VRkRGaHRkVEhIWFphWlc1U0hIUXNNS3RBZ2w2QVgtOHZ2SVBrblJGeG12UmJ0bkNucnVoZkdjTklheE5iTXoyd0xTXzlMeEhmUmNr?oc=5",
-          "pubdate": "Mon, 21 Dec 2026 16:03:38 GMT",
-          "bias": "bearish",
-          "score": -7
+          "title": "Bitcoin Steadies Near $47,500 as ETF Inflows Return Ahead of $9.3 Billion Options Expiry - BigGo Finance",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9POWVvSEFfbm5penJrUGlaZzk4ejVQdFFUWjMySTQwYm5WQkZvWWxEWTM1NHlNUldtUmtpOGdSUTA2ejFLZEc4Y3Z4RVFNaHBhYk0zY1VaaUlHb2pxRUh2OUNIOXluN2tkUGJvTjNBZDQ5eDR5c0E?oc=5",
+          "pubdate": "Thu, 24 Dec 2026 09:55:00 GMT",
+          "bias": "bullish",
+          "score": 7
         },
         {
-          "title": "Crypto ETFs Record $105.2 Million in Outflows as Bitcoin and Ethereum Funds Face Withdrawals - FinanceFeeds",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRHk4ZW1VQlgybDF0cFVjb2FtSDctNms2Rl9TYnp1MW56RUhJVnROblN0clRGU0xIODlEQXkxVzgzUzVmZ29RTjRXbzgzLVJaVXMxVkhpQmRIRXMyUWd5Ny1SVHVVeXdQcmhQOXZGN3U0Z3lCeEFEMEdkTjVPckdsYjhHUVRSc1BGLVloVzBtY2pIcnZETlhqcDl1czRCUVVNNURUM3paUV9sN29fM1owUklScW1EQ3RE?oc=5",
-          "pubdate": "Wed, 23 Dec 2026 12:33:08 GMT",
-          "bias": "bearish",
-          "score": -6
-        },
-        {
-          "title": "IBIT Price Forecast \u2014 NASDAQ:IBIT ($25.73) $28.92 Upside Target on Slowing $1.92B Bitcoin ETF Outflows - TradingNEWS",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUpHN2Rhb1o3Z04yblNJWDRBUXBHVWMxUGhOcThOTmJrdS1PMUtucUttTnBaMTlTREgwWE9ZWXNXUF8tRkZmWkFmRFA1NlBmSk5nVW13NWdVcjZKa3RZV0tKYXl3RzhGY3dQYUpwcWdMMXlJTFdVaXhGNWlNRDRqenhBcEN0LXdIdUZUY3pXaGJEWVZ4LVVUOWlmNEw5M2FYS1JaNnpaSU1WU1h6VW95NFBiV2tmRTZs?oc=5",
-          "pubdate": "Tue, 22 Dec 2026 21:29:35 GMT",
+          "title": "Spot Bitcoin ETF Outflows Hit $2B; Ether Sees Flows - Briefs Finance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnoyNWluNUhWbmRWR2RrWmV5ay1rOV9lckRjbkxMbjd1MU9FWDVzSlhianZ2d3ZYX3lxbnUwSldpVjdTUUxVcFVsZ3lPNVNRVW51N1RZMlFORkdHeUdMaVZJcFZtOUZtTDVSNjE1bDFnZ19xNGpaSFNKMDVJRlZiSkhlZlhQQVZDNEZTT3M2dWw?oc=5",
+          "pubdate": "Wed, 23 Dec 2026 23:31:00 GMT",
           "bias": "bearish",
           "score": -6
         },
@@ -207,6 +186,13 @@
           "pubdate": "Tue, 22 Dec 2026 13:21:48 GMT",
           "bias": "bullish",
           "score": 6
+        },
+        {
+          "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SMlZEalFuN2dmTmJLM1FRMm9waWpTcEJ0c0pmMUluVnByWVoyRGZGSkQ1SE53VnNpRkdVZm94azdyR1E1bC1JTDl4ekczMEdqMWdfd01sZWdmZ0REdEQzRWhOdUFLNWNBRVRzWlBZZGIxaWgzMG90Yk5LaUJSUdIBgwFBVV95cUxQVlpzSmdOb2NwcmZGYk45UTRjUms5aDlUd3FVZmZZOFhMdmF5d2VINEJDVC0xc2dlQmVEdXllUDhYNGlya0EzYlc2ckpNRFhYc1hNTDFCX1hWZVoyZ1JLcEx5YjhsRUxiSFlCVXNGd3FYTUxQam93d2QtU25PZGFXMEpNTQ?oc=5",
+          "pubdate": "Wed, 23 Dec 2026 17:48:13 GMT",
+          "bias": "bullish",
+          "score": 3
         },
         {
           "title": "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave - Yahoo Finance",
