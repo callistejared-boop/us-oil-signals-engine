@@ -1,13 +1,3 @@
-{"ts": "2026-08-20T19:31:59+00:00", "event": "regime", "symbol": "BTCUSD", "primary": "Strong Bull Trend", "confidence": 78, "quality": 84, "transition": "low", "tags": [], "mode": "advisory"}
-{"ts": "2026-08-20T19:31:59+00:00", "event": "regime", "symbol": "WTIUSD", "primary": "Distribution", "confidence": 3, "quality": 34, "transition": "high", "tags": ["Low Volatility", "Contraction"], "mode": "advisory"}
-{"ts": "2026-08-20T20:01:29+00:00", "event": "regime", "symbol": "XAUUSD", "primary": "Strong Bull Trend", "confidence": 47, "quality": 67, "transition": "high", "tags": [], "mode": "advisory"}
-{"ts": "2026-08-20T20:01:29+00:00", "event": "regime", "symbol": "EURUSD", "primary": "Strong Bull Trend", "confidence": 60, "quality": 80, "transition": "low", "tags": ["Low Volatility", "Illiquid"], "mode": "advisory"}
-{"ts": "2026-08-20T20:01:29+00:00", "event": "regime", "symbol": "BTCUSD", "primary": "Strong Bull Trend", "confidence": 74, "quality": 83, "transition": "low", "tags": [], "mode": "advisory"}
-{"ts": "2026-08-20T20:01:30+00:00", "event": "regime", "symbol": "WTIUSD", "primary": "Distribution", "confidence": 11, "quality": 40, "transition": "medium", "tags": ["Low Volatility", "Contraction"], "mode": "advisory"}
-{"ts": "2026-08-20T20:45:30+00:00", "event": "regime", "symbol": "XAUUSD", "primary": "Strong Bull Trend", "confidence": 47, "quality": 67, "transition": "high", "tags": [], "mode": "advisory"}
-{"ts": "2026-08-20T20:45:30+00:00", "event": "regime", "symbol": "EURUSD", "primary": "Strong Bull Trend", "confidence": 60, "quality": 80, "transition": "low", "tags": ["Low Volatility", "Illiquid"], "mode": "advisory"}
-{"ts": "2026-08-20T20:45:31+00:00", "event": "regime", "symbol": "BTCUSD", "primary": "Strong Bull Trend", "confidence": 74, "quality": 83, "transition": "low", "tags": [], "mode": "advisory"}
-{"ts": "2026-08-20T20:45:31+00:00", "event": "regime", "symbol": "WTIUSD", "primary": "Distribution", "confidence": 22, "quality": 52, "transition": "low", "tags": ["Low Volatility", "Contraction"], "mode": "advisory"}
 {"ts": "2026-08-20T21:10:25+00:00", "event": "regime", "symbol": "XAUUSD", "primary": "Strong Bull Trend", "confidence": 47, "quality": 67, "transition": "high", "tags": [], "mode": "advisory"}
 {"ts": "2026-08-20T21:10:26+00:00", "event": "regime", "symbol": "EURUSD", "primary": "Strong Bull Trend", "confidence": 60, "quality": 80, "transition": "low", "tags": ["Low Volatility", "Illiquid"], "mode": "advisory"}
 {"ts": "2026-08-20T21:10:27+00:00", "event": "regime", "symbol": "BTCUSD", "primary": "Strong Bull Trend", "confidence": 74, "quality": 83, "transition": "low", "tags": [], "mode": "advisory"}
@@ -4998,3 +4988,13 @@
 {"ts": "2026-12-30T19:48:14+00:00", "event": "regime", "symbol": "EURUSD", "primary": "Accumulation", "confidence": 33, "quality": 46, "transition": "medium", "tags": ["Low Volatility", "Contraction"], "mode": "advisory"}
 {"ts": "2026-12-30T19:48:14+00:00", "event": "regime", "symbol": "BTCUSD", "primary": "Accumulation", "confidence": 16, "quality": 50, "transition": "low", "tags": ["Low Volatility", "Contraction"], "mode": "advisory"}
 {"ts": "2026-12-30T19:48:15+00:00", "event": "regime", "symbol": "WTIUSD", "primary": "Accumulation", "confidence": 21, "quality": 39, "transition": "high", "tags": ["Low Volatility", "Contraction"], "mode": "advisory"}
+{"ts": "2026-12-31T00:48:43+00:00", "event": "regime", "symbol": "XAUUSD", "primary": "Weak Bear Trend", "confidence": 44, "quality": 51, "transition": "medium", "tags": ["Low Volatility"], "mode": "advisory"}
+{"ts": "2026-12-31T00:48:43+00:00", "event": "regime", "symbol": "EURUSD", "primary": "Accumulation", "confidence": 29, "quality": 39, "transition": "high", "tags": [], "mode": "advisory"}
+{"ts": "2026-12-31T00:48:44+00:00", "event": "regime", "symbol": "BTCUSD", "primary": "Range", "confidence": 18, "quality": 12, "transition": "high", "tags": [], "mode": "advisory"}
+{"ts": "2026-12-31T00:48:46+00:00", "event": "confluence_quality", "symbol": "BTCUSD", "score": 57, "quality_score": 82, "independent_agreement": 0.66, "n_conflicts": 0}
+{"ts": "2026-12-31T00:48:46+00:00", "event": "confluence_held", "symbol": "BTCUSD", "score": 57, "final_tier": "rejected", "disagree": ["mean reversion (overextended)", "volume profile (buying above value)", "candlestick pattern (opposing pattern just printed)"]}
+{"ts": "2026-12-31T00:48:46+00:00", "event": "decision_snapshot", "symbol": "BTCUSD", "direction": "long", "decision_id": "BTCUSD-2026-12-31T00:45:00", "stage": "confluence_assessment", "final_action": "rejected"}
+{"ts": "2026-12-31T00:48:46+00:00", "event": "regime", "symbol": "WTIUSD", "primary": "Accumulation", "confidence": 27, "quality": 44, "transition": "medium", "tags": ["Low Volatility", "Contraction"], "mode": "advisory"}
+{"ts": "2026-12-31T00:48:48+00:00", "event": "confluence_quality", "symbol": "WTIUSD", "score": 37, "quality_score": 55, "independent_agreement": 0.42, "n_conflicts": 0}
+{"ts": "2026-12-31T00:48:48+00:00", "event": "confluence_held", "symbol": "WTIUSD", "score": 37, "final_tier": "rejected", "disagree": ["news", "COT positioning", "Brent-WTI/crack spreads", "seasonality", "candlestick pattern (opposing pattern just printed)", "session model (Judas Swing implies the opposite direction)"]}
+{"ts": "2026-12-31T00:48:48+00:00", "event": "decision_snapshot", "symbol": "WTIUSD", "direction": "short", "decision_id": "WTIUSD-2026-12-30T19:00:00", "stage": "confluence_assessment", "final_action": "rejected"}
